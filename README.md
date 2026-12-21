@@ -185,17 +185,14 @@ I'm focused on understanding how technologies work internally, not just how to u
 <!--START_SECTION:waka-->
 
 ```txt
-From: 19 January 2026 - To: 19 December 2026
+From: 19 January 2026 - To: 20 December 2026
 
-Total Time: 206 hrs 11 mins
+Total Time: 209 hrs 9 mins
 
-TypeScript           71 hrs 21 mins        ████████▒░░░░░░░░░░░░░░░░   32.94 %
-Python               45 hrs 40 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.08 %
-CSS                  22 hrs 59 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.62 %
-JSON                 16 hrs 9 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.46 %
-Rust                 14 hrs 53 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.87 %
-HTML                 13 hrs 36 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   06.28 %
-Other                10 hrs 26 mins        █▒░░░░░░░░░░░░░░░░░░░░░░░   04.82 %
+TypeScript           71 hrs 21 mins        ████████░░░░░░░░░░░░░░░░░   31.59 %
+Python               47 hrs 9 mins         █████▒░░░░░░░░░░░░░░░░░░░   20.87 %
+CSS                  22 hrs 59 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.18 %
+Other                16 hrs 44 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.41 %
 ```
 
 <!--END_SECTION:waka-->
